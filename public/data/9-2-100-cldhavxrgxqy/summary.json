@@ -1,0 +1,26 @@
+{
+  "total_trips_completed": 100,
+  "completion_rate": 100.0,
+  "average_wait_time": 1705.43,
+  "average_travel_time": 216.98,
+  "total_distance_km": 444.7512824539806,
+  "productive_distance_km": 67.36122079790088,
+  "efficiency_percentage": 15.145818225913917,
+  "active_tricycles": 9,
+  "total_tricycles": 9,
+  "simulation_parameters": {
+    "total_trikes": 9,
+    "total_terminals": 2,
+    "total_passengers": 100,
+    "use_smart_scheduler": true,
+    "trike_capacity": 3,
+    "is_realistic": true,
+    "use_fixed_hotspots": true,
+    "use_fixed_terminals": false,
+    "road_passenger_chance": 1.0,
+    "roaming_trike_chance": 1.0,
+    "s_enqueue_radius_meters": 50,
+    "enqueue_radius_meters": 50,
+    "maxCycles": 2
+  }
+}

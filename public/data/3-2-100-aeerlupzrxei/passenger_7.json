@@ -1,0 +1,47 @@
+{
+  "id": "passenger_7",
+  "type": "passenger",
+  "src": {
+    "type": "point",
+    "data": [121.058231, 14.642137]
+  },
+  "dst": {
+    "type": "point",
+    "data": [121.056109, 14.64247]
+  },
+  "createTime": 0,
+  "deathTime": 1700,
+  "pickupTime": 1633,
+  "path": [
+    {
+      "type": "point",
+      "data": [121.058231, 14.642137]
+    }
+  ],
+  "events": [
+    {
+      "type": "APPEAR",
+      "time": 0,
+      "location": [121.058231, 14.642137]
+    },
+    {
+      "type": "ENQUEUE",
+      "data": "trike_0",
+      "time": 1606,
+      "location": [121.058231, 14.642137]
+    },
+    {
+      "type": "LOAD",
+      "data": "trike_0",
+      "time": 1633,
+      "location": [121.05823, 14.64214]
+    },
+    {
+      "type": "DROP-OFF",
+      "data": "trike_0",
+      "time": 1700,
+      "location": [121.05625023575756, 14.642498047151511]
+    }
+  ],
+  "claimed_by": "trike_0"
+}

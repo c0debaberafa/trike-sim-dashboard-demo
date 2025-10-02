@@ -1,0 +1,23 @@
+{
+  "id": "15-2-200-ichwguobvshp",
+  "seed": null,
+  "maxTime": 5000,
+  "totalTrikes": 15,
+  "totalPassengers": 200,
+  "totalTerminals": 2,
+  "roadPassengerChance": 1,
+  "roamingTrikeChance": 1,
+  "hotspots": 2,
+  "smartScheduling": true,
+  "isRealistic": true,
+  "trikeConfig": {
+    "capacity": 3,
+    "speed": 5.556,
+    "maxCycles": 1,
+    "s_enqueue_radius_meters": 50,
+    "enqueue_radius_meters": 200
+  },
+  "endTime": [2779],
+  "elapsedTime": 13.85863709449768,
+  "lastActivityTime": 2779
+}
